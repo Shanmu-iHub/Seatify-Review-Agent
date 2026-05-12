@@ -6,11 +6,16 @@ import time
 from datetime import datetime, timedelta
 import random
 from bs4 import BeautifulSoup
+import os
+from dotenv import load_dotenv
+
+# Load environment variables
+load_dotenv()
 
 logger = logging.getLogger(__name__)
 
 # SERPAPI Configuration
-SERPAPI_KEY = "b998058392a139c65cf9d04b38c53e797b1321bc1d6dc3b25b9ad2c6bc919060"
+SERPAPI_KEY = os.getenv("SERPAPI_KEY")
 SERPAPI_BASE_URL = "https://serpapi.com/search"
 
 def search_shiksha_with_serpapi(college_name: str) -> list:
