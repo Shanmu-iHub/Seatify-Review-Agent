@@ -6,3 +6,4 @@ beautifulsoup4==4.12.3
 sqlalchemy==2.0.30
 lxml==5.2.1
 selenium==4.15.2
+python-dotenv==1.0.1

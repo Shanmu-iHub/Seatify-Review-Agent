@@ -1,4 +1,7 @@
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # ── WooCommerce ──────────────────────────────────────────────
 WC_URL    = os.getenv("WC_URL", "https://he.seatifyai.com")
